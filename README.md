@@ -282,6 +282,8 @@ _Major updates and announcements are shown below. Scroll for full timeline._
 
 [2026-08] ❌️[StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation](https://arxiv.org/abs/2608.26336)
 
+[2026-08] ✅[VGI-Bench: Probing Visual Intelligence in Video Generation Models](https://arxiv.org/abs/2608.19583)
+
 [2026-08] ❌️[CamWorldQA: Perceptual Quality Assessment of Camera-Controlled World Video Generation](https://arxiv.org/abs/2608.18710)
 
 [2026-08] ✅[PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives](https://arxiv.org/abs/2608.13552)
